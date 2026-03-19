@@ -1,0 +1,12 @@
+com\brokeroffice\springbootws\models\MessagingParams.class
+com\brokeroffice\springbootws\models\mongo_rosca\Mongo_GroupWithdrawalApprovals.class
+com\brokeroffice\springbootws\models\mongo_rosca\Mongo_GroupWithdrawalRepository.class
+com\brokeroffice\springbootws\models\Dao.class
+com\brokeroffice\springbootws\CustomMessage.class
+com\brokeroffice\springbootws\models\SmsSender.class
+com\brokeroffice\springbootws\MessagePublisher.class
+com\brokeroffice\springbootws\MQConfig.class
+com\brokeroffice\springbootws\models\CardSmsModel.class
+com\brokeroffice\springbootws\WhatsAppCrawler.class
+com\brokeroffice\springbootws\models\SmsType.class
+com\brokeroffice\springbootws\WebConfig.class
